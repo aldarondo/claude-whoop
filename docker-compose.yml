@@ -2,7 +2,7 @@ services:
   claude-whoop:
     image: ghcr.io/aldarondo/claude-whoop:latest
     container_name: claude-whoop
-    restart: unless-stopped
+    restart: always
     environment:
       - WHOOP_CLIENT_ID=${WHOOP_CLIENT_ID}
       - WHOOP_CLIENT_SECRET=${WHOOP_CLIENT_SECRET}
